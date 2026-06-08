@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dhivya Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Dhivya Rani G</h1>
+    <p>Full Stack Development Intern</p>
+</header>
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section  id="about">
+
+    <h2>About Me</h2>
+    <p>
+        I am Dhivya Rani G, a Computer Science student passionate about
+        Java Programming, Web Development, and Full Stack Development.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>Java</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>MySQL</li>
+    </ul>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+        <h3>Student Management System</h3>
+        <p>Developed using Java and MySQL to manage student records.</p>
+    </div>
+
+    <div class="project">
+        <h3>Personal Portfolio Website</h3>
+        <p>Built using HTML, CSS and JavaScript to showcase skills and projects.</p>
+    </div>
+
+    <div class="project">
+        <h3>Library Management System</h3>
+        <p>Database project developed using MySQL and DBMS concepts.</p>
+    </div>
+
+</section>
+
+<section id="contact" >
+    <h2>Contact</h2>
+    <p>Email: dhivyarani9504@gmail.com</p>
+    <p>Phone: +91 9944125653</p>
+     <p>📍 Location: Tamil Nadu, India</p>
+</section>
+<footer>
+    <p>© 2026 Dhivya Rani G | Portfolio Website</p>
+</footer>
+
+</body>
+</html>
